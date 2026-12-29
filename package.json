@@ -1,0 +1,10 @@
+{
+  "name": "big-douze-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Bot by BIG DOUZE",
+  "main": "big-douze.js",
+  "scripts": {
+    "start": "node big-douze.js"
+  },
+  "dependencies": {}
+}
